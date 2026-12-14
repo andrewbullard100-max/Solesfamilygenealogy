@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Soule Line — George Soule, Mayflower 1620 → Andrew Bullard, 2026</title>
-<meta name="description" content="A documented family lineage from Mayflower passenger George Soule to the Soles family of Columbus County, North Carolina.">
+<meta name="description" content="A family record from Mayflower passenger George Soule toward the Soles family of Columbus County, North Carolina, with each claim tied to a source or marked unproved.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
@@ -77,7 +77,13 @@
 
   .timeline{max-width:var(--max-w);margin:0 auto 40px;padding:0 24px;position:relative;}
   .timeline::before{content:"";position:absolute;left:47px; top:6px; bottom:6px;width:2px;background:repeating-linear-gradient(180deg,var(--brass) 0 6px, transparent 6px 12px);}
-  @media (max-width:680px){ .timeline::before{left:23px;} }
+  @media (max-width:680px){
+    .timeline::before{left:23px;}
+    .royal-card{padding:72px 22px 32px;}
+    .seal{width:78px;height:78px;right:12px;top:-16px;}
+    .royal-eyebrow{max-width:14em;}
+    .royal-card h2{padding-right:64px;}
+  }
   .gen{position:relative;padding-left:96px;margin-bottom:46px;}
   @media (max-width:680px){ .gen{padding-left:52px;} }
   .gen-num{position:absolute;left:0; top:0;width:56px; height:56px;border-radius:50%;background:var(--card);border:2px solid var(--brass);display:flex; align-items:center; justify-content:center;font-family:'Cormorant Garamond', serif;font-weight:700;font-size:22px;color:var(--ink);z-index:2;}
@@ -87,11 +93,18 @@
   .gen-name{font-size:24px;font-weight:600;margin:0;}
   .gen-dates{font-family:'IM Fell English SC', serif;letter-spacing:0.06em;color:var(--ink-soft);font-size:14px;}
   .status{display:inline-block;font-family:'IM Fell English SC', serif;letter-spacing:0.08em;text-transform:uppercase;font-size:11px;padding:4px 10px;border-radius:20px;color:#fff;margin-left:auto;}
-  .status.confirmed{background:var(--confirmed);}
-  .status.supported{background:var(--supported);}
+  .status.documented{background:var(--confirmed);}
   .status.probable{background:var(--probable);}
+  .status.unproven{background:var(--seal);}
   .status.secondary{background:var(--secondary);}
   .status.living{background:var(--living);}
+  .elog{background:var(--card);border:1px solid var(--card-line);border-radius:3px;padding:16px 18px;margin:0 0 12px;}
+  .elog h3{margin:0 0 6px;font-size:18px;line-height:1.25;}
+  .elog p{margin:4px 0;font-size:14.5px;}
+  .elog .src{color:var(--ink-soft);font-size:13.5px;}
+  .group-label{font-family:'IM Fell English SC', serif;letter-spacing:0.14em;text-transform:uppercase;font-size:13px;color:var(--brass);margin:28px 0 10px;}
+  .unused{font-size:13.5px;color:var(--ink-soft);}
+  .unused li{margin:4px 0;}
   .gen-note{font-size:15.5px;color:var(--ink);margin:8px 0 0;}
   .gen-flag{margin-top:12px;font-size:13.5px;color:var(--seal-dark);background:#f3e6df;border-left:3px solid var(--seal);padding:8px 12px;}
   .gallery{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap;}
@@ -139,238 +152,219 @@
 <div class="royal">
   <div class="royal-card" id="royal-grant">
     <div class="seal"><span>Anno<br>1735<br>Geo. II R.</span></div>
-    <p class="royal-eyebrow">Family Lore, Confirmed</p>
+    <p class="royal-eyebrow">A Crown grant, counted again</p>
     <h2>A King's Land, Granted to a Soule</h2>
-    <p>The family story always held that our land in North Carolina traced back to a grant from the English Crown. It turns out that's not embellishment — it's on paper, and it's even better than one grant. Between February and September 1735, Benjamin Soule Sr. (Gen. 10) received <strong>three separate Crown Grants</strong> in Bladen County totaling 690 acres, all issued in the name of King George II — more than a generation before Benjamin's grandson would help found a country that no longer answered to kings at all.</p>
+    <p>The family story always held that the North Carolina land came from the English Crown. A Crown grant is real. The telling that used to sit here — three grants, 690 acres, and file numbers 321, 322, and 324 together on one page — is not what the scan shows. The patent-book page records <strong>two grants to Benjamin Soul</strong>: 50 acres, dated 20 February 1735, and 320 acres, dated 13 September 1735. The numbers in the margin of that page are 1021 and 1023.</p>
     <div class="royal-facts">
-      <div><span class="k">Grantee</span><span class="v">Benjamin Soule Sr.</span></div>
-      <div><span class="k">Acreage</span><span class="v">690 acres (3 grants)</span></div>
-      <div><span class="k">Location</span><span class="v">Bladen Precinct, NC</span></div>
-      <div><span class="k">Dated</span><span class="v">Feb 20 &amp; Sept 13, 1735</span></div>
+      <div><span class="k">Grantee</span><span class="v">Benjamin Soul</span></div>
+      <div><span class="k">On this page</span><span class="v">50 acres and 320 acres</span></div>
+      <div><span class="k">Location</span><span class="v">Bladen County, NC</span></div>
+      <div><span class="k">Dated on the page</span><span class="v">20 Feb &amp; 13 Sept 1735</span></div>
       <div><span class="k">Authority</span><span class="v">King George II</span></div>
-      <div><span class="k">Record</span><span class="v">File Nos. 321, 322, 324 (Bladen Co.)</span></div>
+      <div><span class="k">File card</span><span class="v">No. 324 is the 320-acre grant</span></div>
     </div>
     <a class="royal-img-link" href="#lb-royal">
-      <img src="images/gen10-ROYAL-crown-grant-1735.jpg" alt="NC Crown Grant File No.324 — one of three grants to Benjamin Soule, Bladen County, 1735, King George II">
+      <img src="images/patent-book-benjamin-soul-1735.jpg" alt="Patent book page with two grants to Benjamin Soul, 50 acres dated 20 February 1735 and 320 acres dated 13 September 1735">
     </a>
-    <p class="royal-caption">Click to enlarge — high-resolution NC State Archives scan (Microfilm S.108.160-3, Frame 161), Bladen County land grant register, showing File Nos. 321, 322, and 324 together on one page</p>
-    <p class="royal-note">One honest caveat for family retellings: these three are the only grants in the record actually issued by the Crown. The later 1758, 1793, and 1815 land patents held by Benjamin's descendants (Gen. 8 and Gen. 9, below) were entered or issued by the sovereign State of North Carolina, after independence — still land, still ours, just no longer the King's to give.</p>
+    <p class="royal-caption">Patent-book page: Benjamin Soul, 50 acres (20 February 1735) and 320 acres (13 September 1735). The margin numbers are 1021 and 1023, not files 321, 322, and 324.</p>
+    <p class="royal-note">A separate card, File No. 324, is that 320-acre grant: Bladen County, Soul, Benjamin, 320 acres, issued 13 September 1735, Book 5, page 369. The council journal for September 1735 also ordered a second 320-acre patent, then held patents for 300 acres above Swann's Creek and 320 acres on Hammond's Creek until 20 January. On 20 February 1735/6 the council granted 50 acres and 100 acres more. Those extra tracts are not on this one page. A compiled Mayflower account describes one 320-acre grant dated 20 January 1735/6. Nothing here is a state grant of 1758. North Carolina had no state grants before independence. The later patents of 1793 and 1815 are state grants, and they are a different story.</p>
   </div>
 </div>
 
-<div id="lb-royal" class="lightbox"><a href="#royal-grant" class="close">&times; close</a><img src="images/gen10-ROYAL-crown-grant-1735.jpg"><p class="cap">NC Crown Grant File No.324, Bladen County — one of three grants to Benjamin Soule totaling 690 acres, 1735, in the name of King George II.</p></div>
+<div id="lb-royal" class="lightbox"><a href="#royal-grant" class="close">&times; close</a><img src="images/patent-book-benjamin-soul-1735.jpg" alt=""><p class="cap">Patent book: two grants to Benjamin Soul, 50 acres dated 20 February 1735 and 320 acres dated 13 September 1735. Margin numbers 1021 and 1023.</p></div>
 
 <section class="section-head" id="timeline-head">
   <p class="eyebrow">Thirteen Generations</p>
   <h2>From Plymouth to Hope Mills</h2>
-  <p>Every entry below is rated by how well it's documented — confirmed by primary records, supported by strong secondary evidence, or still an open question. Tap any photograph to see the original source.</p>
+  <p>Every entry is labeled by the record behind it. Documented means a source quoted below says it. Probable means the records point that way and the reason is written out. Unproven family tradition means the family tells it and no document here supports it. Open a picture to see the page it actually is. The <a href="#evidence-log">Evidence Log</a> lists each claim.</p>
 </section>
 
 <main class="timeline">
 
-  <article class="gen">
+  <article class="gen" id="gen13">
     <div class="gen-num">13</div>
     <div class="gen-card">
       <div class="gen-top">
         <h3 class="gen-name">George Soule</h3>
-        <span class="gen-dates">c.1601 – 1679</span>
-        <span class="status confirmed">Confirmed · Mayflower 1620</span>
+        <span class="gen-dates">of Duxbury, will 1677</span>
+        <span class="status documented">Documented</span>
       </div>
-      <p class="gen-note">Signed the Mayflower Compact at Cape Cod on November 11, 1620, one of forty-one signers establishing the first framework of self-government in the colony. Servant to Edward Winslow on the crossing; later a landowner and Plymouth Court deputy in Duxbury, Massachusetts. One of 22 lines recognized by the General Society of Mayflower Descendants.</p>
-      <p class="gen-flag">Note on this image: the original 1620 Compact document doesn't survive anywhere — it was lost centuries ago. What's shown here is a widely-circulated commemorative reproduction pairing Bradford's handwritten copy with the 1669 printed version from Morton's <em>New England's Memorial</em>, which lists "George Soule" among the signers (third column) and reproduces a facsimile signature reading "George Soule Senr." A photo mislabeled in the original archive was removed from this spot previously — this replaces it correctly.</p>
+      <p class="gen-note">George Soule is one of the 51 Mayflower passengers the General Society of Mayflower Descendants lists as having known descendants today, in 26 families. His will, dated 11 August 1677 at Duxbury, with a codicil of 20 September 1677, calls him George Soule senior of Duxbury and says he had already given his Dartmouth land to his sons Nathaniel and George. It does not name a son William.</p>
+      <p class="gen-flag">The original 1620 Compact does not survive. The picture is a commemorative print. It lists George Soule among the signers and carries a facsimile signature. It is not the lost original.</p>
       <div class="gallery">
-        <a class="thumb" href="#lb1"><img src="images/gen13-mayflower-compact-broadside.jpg" alt="Mayflower Compact 1620 commemorative reproduction"><span>Mayflower Compact 1620 — commemorative reproduction, listing George Soule</span></a>
+        <a class="thumb" href="#lb1"><img src="images/mayflower-compact-commemorative.jpg" alt="Commemorative Mayflower Compact print listing George Soule"><span>Commemorative Compact print, listing George Soule</span></a>
       </div>
     </div>
   </article>
 
-  <article class="gen">
+  <article class="gen" id="gen12">
     <div class="gen-num">12</div>
     <div class="gen-card">
       <div class="gen-top">
-        <h3 class="gen-name">George Soule II</h3>
-        <span class="gen-dates">c.1639 – 1704</span>
-        <span class="status supported">Supported</span>
+        <h3 class="gen-name">George Soule of Dartmouth</h3>
+        <span class="gen-dates">will 1697, died by May 1704</span>
+        <span class="status documented">Documented</span>
       </div>
-      <p class="gen-note">Son of the Mayflower's George Soule, married Deborah, and had eight children. Newly restored to this record — earlier drafts skipped him entirely and connected his son William directly to the Mayflower passenger, which the documented children's list doesn't support.</p>
-      <p class="gen-flag">Both wills survive and connect this generation directly: George Soule's 1677 will names his son "George," and George Soule II's own 1697 will names his "eldest son William" (Gen. 11). Both are transcribed in <em>The Mayflower Descendant</em>, Vol. VII (1905), pp. 210–212 — <a href="https://archive.org/details/mayflowerdescendv7mass" target="_blank" rel="noopener">read the full volume at archive.org</a>. No image of the original wills is in this archive yet.</p>
+      <p class="gen-note">His will is dated 25 March 1697, the Quaker "first month," and was proved 30 June 1704. He died at Dartmouth shortly before the inventory of 17 May 1704. The will names his wife Deborah and seven children: eldest son William, sons John and Nathan, and daughters Deborah, Mary, Lydia, and Sarah. William is the next generation. An earlier draft skipped this George and hung William directly on the Mayflower passenger. The two wills do not allow that.</p>
+      <p class="gen-flag">His will is in <em>The Mayflower Descendant</em>, vol. VII (1905), pp. 211–212. The passenger's 1677 will is a different article. It is not in that volume. No image of either original will is in this archive. A birth year for this George is not in the will.</p>
     </div>
   </article>
 
-  <article class="gen">
+  <article class="gen" id="gen11">
     <div class="gen-num">11</div>
     <div class="gen-card">
       <div class="gen-top">
         <h3 class="gen-name">William Soule</h3>
-        <span class="gen-dates">c.1671 – 1723</span>
-        <span class="status supported">Supported</span>
+        <span class="gen-dates">eldest son of George of Dartmouth</span>
+        <span class="status documented">Documented</span>
       </div>
-      <p class="gen-note">Grandson — not son — of the Mayflower's George Soule. Married Hannah Eaton in Dartmouth around 1691; the couple raised eleven children there, including Benjamin (Gen. 10).</p>
-      <div class="gallery">
-        <a class="thumb" href="#lb2"><img src="images/gen11-dartmouth-quaker-lineage-1.jpg" alt="Dartmouth Quaker records"><span>Dartmouth Quaker records — Soule family lineage</span></a>
-        <a class="thumb" href="#lb3"><img src="images/gen11-dartmouth-quaker-lineage-2.jpg" alt="Dartmouth Quaker records continued"><span>Dartmouth Quaker records — continued</span></a>
-      </div>
+      <p class="gen-note">The 1697 will names him eldest son and executor. The 1929 Dartmouth vital records, which match the handwritten birth list in this archive, record Benjamin, son of William, born 14 May 1698. A church record cited there as C.R.3 adds the mother's name Hannah. The birth entry does not give her a surname, and it does not give a marriage date. The children of William named in that compilation are the documented set. A count of eleven, and a marriage "about 1691," are not stated there.</p>
     </div>
   </article>
-  <div id="lb1" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen13-mayflower-compact-broadside.jpg"><p class="cap">Mayflower Compact 1620 — commemorative reproduction pairing Bradford's handwritten copy with the 1669 printed version from Morton's New England's Memorial. George Soule appears in the printed signer list and in facsimile signature.</p></div>
-  <div id="lb2" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen11-dartmouth-quaker-lineage-1.jpg"><p class="cap">Dartmouth Quaker Records — Soule family births and lineage.</p></div>
-  <div id="lb3" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen11-dartmouth-quaker-lineage-2.jpg"><p class="cap">Dartmouth Quaker Records — Soule family lineage, continued.</p></div>
 
-  <article class="gen">
+  <article class="gen" id="gen10">
     <div class="gen-num">10</div>
     <div class="gen-card">
       <div class="gen-top">
-        <h3 class="gen-name">Benjamin Soule Sr.</h3>
-        <span class="gen-dates">1698 – 1774</span>
-        <span class="status confirmed">Confirmed · 5 sources</span>
+        <h3 class="gen-name">Benjamin Soule</h3>
+        <span class="gen-dates">b. 14 May 1698, Dartmouth</span>
+        <span class="status documented">Documented</span>
       </div>
-      <p class="gen-note">Born in Dartmouth, Massachusetts; married Mary Holway there on October 25, 1721. In 1735 received three Crown Grants totaling 690 acres in Bladen County, NC, under King George II — the land grants behind the family's oldest story, told above. Died in North Carolina in 1774.</p>
+      <p class="gen-note">Born 14 May 1698, son of William. Married Mary Holway of Sandwich on 25 October 1721; he is called Benjamin Sole of Dartmouth in the Sandwich register. The Dartmouth birth registers record his children in one group: Silvanus (the book spells it Sulvenus), 6 August 1722; Benjamin, 28 November 1724; Mary, 9 March 1726/7; Anne, 24 October 1729; and Joseph, son of Benjamin and Anne, 11 January 1731. Only Joseph's line names the mother, and it names her Anne, not Mary Holway.</p>
+      <p class="gen-note">In North Carolina the patent book shows the 50-acre and 320-acre grants described above, and File No. 324 is the 320-acre card. His death is not 1774 in any record here. A compiled Mayflower account says he died in North Carolina after 1743 and before 1769. That account is secondary, and the court case and tax list it relies on are not in this archive. No grandson of his is shown founding a country.</p>
       <div class="gallery">
-        <a class="thumb" href="#lb-royal2"><img src="images/gen10-ROYAL-crown-grant-1735.jpg" alt="1735 Crown Grant"><span>Crown Grants No.321/322/324, 1735 (see feature above)</span></a>
-        <a class="thumb" href="#lb4"><img src="images/gen10-sandwich-register-marriage-1721.jpg" alt="Sandwich Vital Register"><span>Sandwich Vital Register — marriage, Oct 25 1721</span></a>
+        <a class="thumb" href="#lb-royal2"><img src="images/patent-book-benjamin-soul-1735.jpg" alt="Two 1735 grants to Benjamin Soul"><span>Two grants, 50 and 320 acres, 1735</span></a>
+        <a class="thumb" href="#lb-file324"><img src="images/bladen-file-324-benjamin-soul.jpg" alt="File 324 card, Benjamin Soul, 320 acres"><span>File No. 324, 320 acres, 13 Sept 1735</span></a>
+        <a class="thumb" href="#lb-marriage"><img src="images/sandwich-marriage-1721.jpg" alt="Sandwich register, Benjamin Sole and Mary Holway, 25 October 1721"><span>Sandwich register, marriage, 25 Oct 1721</span></a>
+        <a class="thumb" href="#lb-births-narr"><img src="images/dartmouth-births-benjamin-children.jpg" alt="Dartmouth register, children of Benjamin Soule, including Joseph born January 1731"><span>Children of Benjamin, including Joseph, 1731</span></a>
+        <a class="thumb" href="#lb-births-list"><img src="images/dartmouth-soule-birth-list.jpg" alt="Soule birth list, Joseph son of Benjamin and Anne, 11 January 1731"><span>Birth list: Joseph, son of Benjamin and Anne</span></a>
       </div>
     </div>
   </article>
-  <div id="lb-royal2" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen10-ROYAL-crown-grant-1735.jpg"><p class="cap">NC Crown Grant File No.324 — one of three grants to Benjamin Soule (Nos. 321, 322, 324), 690 acres total, 1735, King George II.</p></div>
-  <div id="lb4" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen10-sandwich-register-marriage-1721.jpg"><p class="cap">Sandwich Vital Register, pp.68–69 — Benjamin Sole of Dartmouth married Mary Holway, Oct 25, 1721.</p></div>
+  <div id="lb-royal2" class="lightbox"><a href="#gen10" class="close">&times; close</a><img src="images/patent-book-benjamin-soul-1735.jpg" alt=""><p class="cap">Two grants to Benjamin Soul on one patent-book page: 50 acres, 20 February 1735, and 320 acres, 13 September 1735.</p></div>
+  <div id="lb-file324" class="lightbox"><a href="#gen10" class="close">&times; close</a><img src="images/bladen-file-324-benjamin-soul.jpg" alt=""><p class="cap">NC land-grant card, File No. 324: Soul, Benjamin, Bladen County, 320 acres, issued 13 September 1735, Book 5, page 369. This is not a death index.</p></div>
+  <div id="lb-marriage" class="lightbox"><a href="#gen10" class="close">&times; close</a><img src="images/sandwich-marriage-1721.jpg" alt=""><p class="cap">Sandwich vital register, pages 68–69. Benjamin Sole of Dartmouth and Mary Holway of Sandwich were married 25 October 1721.</p></div>
+  <div id="lb-births-narr" class="lightbox"><a href="#gen10" class="close">&times; close</a><img src="images/dartmouth-births-benjamin-children.jpg" alt=""><p class="cap">Dartmouth register, pages 116–117, children of Benjamin Soule. Joseph, son of Benjamin Soule and Anne his wife, born the 11th of the month called January, 1731. Silvanus is recorded 6 August 1722. This is not an 1880 census.</p></div>
+  <div id="lb-births-list" class="lightbox"><a href="#gen10" class="close">&times; close</a><img src="images/dartmouth-soule-birth-list.jpg" alt=""><p class="cap">Soule birth list. Joseph, son of Benjamin and Anne, 11 January 1731. The same page later lists children of a different Joseph, son of William, and his wife Elisabeth. Those are not the North Carolina household.</p></div>
 
-  <article class="gen">
+  <article class="gen" id="gen9">
     <div class="gen-num">9</div>
     <div class="gen-card">
       <div class="gen-top">
-        <h3 class="gen-name">Joseph Soule Sr.</h3>
-        <span class="gen-dates">1731 – 1790</span>
-        <span class="status confirmed">Confirmed · 5 sources</span>
+        <h3 class="gen-name">Joseph Soule, then a Joseph Soles in Brunswick</h3>
+        <span class="gen-dates">b. 11 Jan 1731, Dartmouth</span>
+        <span class="status probable">Probable</span>
       </div>
-      <p class="gen-note">Born in Dartmouth January 11, 1731; migrated south and married Helen Ann Cartrette in North Carolina. Held 140 acres in Bladen County by 1758 (File Nos. 1599/1848), and later land in Brunswick County (Patent No.290, entered 1780, issued 1793). Appears in the 1790 census there and died in Brunswick County that year.</p>
-      <p class="gen-flag">Records disagree on his mother's name: the Dartmouth Quaker register names her "Anne," while Benjamin's own marriage record (above) names his wife Mary Holway. One of these is likely a transcription or indexing error — worth checking the original register page.</p>
+      <p class="gen-note">The Dartmouth birth is documented twice: Joseph, son of Benjamin and Anne, 11 January 1731. What is not documented is that this child is the Joseph Soles of Brunswick County. The reasons for thinking so are on paper, and they stop short of proof. Benjamin's recorded sons include Silvanus, born 1722, and Joseph, born 1731. The Brunswick general index has a deed from Sylvanus Sowl to Joseph Sowl, Book 2, page 114, and a grant from the State to Joseph Sowl, Book 6, page 295. That grant page is Patent No. 290: Joseph Soles, 153 acres on Seven Creek, dated 12 November 1793. The 1790 census of Brunswick County lists a Joseph Soles as a head of household, with Timothy Soles and Nathaniel Soles on the same page.</p>
+      <p class="gen-flag">He did not die in 1790 if he is the man named in the 1793 patent. No marriage to Helen Ann Cartrette is in these records. No 140-acre grant of 1758, and no file numbers 1599 and 1848, are in this archive. A 1758 grant would have been a Crown grant in any case. The children of "Joseph and Elisabeth" on the Dartmouth birth list belong to Joseph, son of William, born 1701, not to the Joseph born in 1731.</p>
       <div class="gallery">
-        <a class="thumb" href="#lb5"><img src="images/gen09-dartmouth-quaker-register-joseph-birth.jpg" alt="Dartmouth Quaker Register"><span>Dartmouth Quaker Register — birth, Jan 11 1731</span></a>
-        <a class="thumb" href="#lb6"><img src="images/gen09-birth-register-joseph-children.jpg" alt="Soule Birth Register"><span>Soule Birth Register — children, 1738–1771</span></a>
-        <a class="thumb" href="#lb7"><img src="images/gen09-1790-census-brunswick.jpg" alt="1790 census Brunswick County"><span>1790 Federal Census, Brunswick Co. NC</span></a>
-        <a class="thumb" href="#lb8"><img src="images/gen09-patent290-1793-state-grant.jpg" alt="Patent No.290, 1793"><span>Patent No.290 — 153 ac., Seven Creek, Nov 1793 (NC state grant)</span></a>
-        <a class="thumb" href="#lb9"><img src="images/gen09-brunswick-deed-book6-detail.jpg" alt="Brunswick Deed Book 6"><span>Brunswick Co. Deed Book 6, p.295</span></a>
-        <a class="thumb" href="#lb10"><img src="images/gen09-brunswick-general-index-1.jpg" alt="Brunswick General Index"><span>Brunswick Co. General Index</span></a>
-        <a class="thumb" href="#lb11"><img src="images/gen09-brunswick-land-records-2.jpg" alt="Brunswick Land Records"><span>Brunswick Co. land records, continued</span></a>
+        <a class="thumb" href="#lb-census1790"><img src="images/census-1790-brunswick-soles.jpg" alt="1790 census, Brunswick County, Joseph Soles"><span>1790 census, Brunswick County</span></a>
+        <a class="thumb" href="#lb-pat290"><img src="images/patent-290-joseph-soles-1793.jpg" alt="Patent 290, Joseph Soles, 153 acres, 12 November 1793"><span>Patent 290, 153 acres, 12 Nov 1793</span></a>
+        <a class="thumb" href="#lb-index"><img src="images/brunswick-index-sowl.jpg" alt="Brunswick general index, Joseph Sowl from Sylvanus Sowl and from the State"><span>Index: Sylvanus Sowl to Joseph Sowl</span></a>
+        <a class="thumb" href="#lb-slip"><img src="images/brunswick-book6-page295-slip.jpg" alt="Slip reading Book 6, page 295"><span>Book 6, page 295, the patent's place in the deed book</span></a>
       </div>
     </div>
   </article>
-  <div id="lb5" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen09-dartmouth-quaker-register-joseph-birth.jpg"><p class="cap">Dartmouth Quaker Register, pp.116–117 — Joseph Soule born Jan 11, 1731.</p></div>
-  <div id="lb6" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen09-birth-register-joseph-children.jpg"><p class="cap">Soule Birth Register, pp.154–155 — children of Joseph & Mary; Joseph & Elizabeth (1738–1771).</p></div>
-  <div id="lb7" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen09-1790-census-brunswick.jpg"><p class="cap">1790 Federal Census, Brunswick County, NC — Joseph Soles household; Timothy & Nathaniel Soles nearby.</p></div>
-  <div id="lb8" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen09-patent290-1793-state-grant.jpg"><p class="cap">Brunswick County Deed Book C, p.295 — Patent No.290: Joseph Soles, 153 acres, Seven Creek, Nov 12, 1793 (State of North Carolina grant).</p></div>
-  <div id="lb9" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen09-brunswick-deed-book6-detail.jpg"><p class="cap">Brunswick County Deed Book — Book 6, Page 295 reference detail.</p></div>
-  <div id="lb10" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen09-brunswick-general-index-1.jpg"><p class="cap">Brunswick County General Index — Joseph Sowl / Soule / Sauls land records.</p></div>
-  <div id="lb11" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen09-brunswick-land-records-2.jpg"><p class="cap">Brunswick County Land Records — Sowl/Soule/Sauls entries, continued.</p></div>
+  <div id="lb-census1790" class="lightbox"><a href="#gen9" class="close">&times; close</a><img src="images/census-1790-brunswick-soles.jpg" alt=""><p class="cap">1790 census, Brunswick County, North Carolina, page 28. Joseph Soles is listed 2, 1, 3. Timothy Soles and Nathaniel Soles are on the same page. This is not the 1721 marriage.</p></div>
+  <div id="lb-pat290" class="lightbox"><a href="#gen9" class="close">&times; close</a><img src="images/patent-290-joseph-soles-1793.jpg" alt=""><p class="cap">Patent No. 290, recorded at Brunswick deed-book page 295: Joseph Soles, 153 acres on Seven Creek, dated 12 November 1793, a grant of the State of North Carolina.</p></div>
+  <div id="lb-index" class="lightbox"><a href="#gen9" class="close">&times; close</a><img src="images/brunswick-index-sowl.jpg" alt=""><p class="cap">Brunswick County general index. Grant, Joseph Sowl from the State, Book 6, page 295. Deed, Joseph Sowl from Sylvanus Sowl, Book 2, page 114. The deed itself is not in this archive.</p></div>
+  <div id="lb-slip" class="lightbox"><a href="#gen9" class="close">&times; close</a><img src="images/brunswick-book6-page295-slip.jpg" alt=""><p class="cap">A finder slip for Book 6, page 295, the deed-book page where Patent 290 is written out.</p></div>
 
-  <article class="gen">
+  <article class="gen" id="gen8">
     <div class="gen-num">8</div>
     <div class="gen-card">
       <div class="gen-top">
-        <h3 class="gen-name">Joseph F. Soles</h3>
-        <span class="gen-dates">1766 – 1843</span>
-        <span class="status confirmed">Confirmed · 3 sources</span>
+        <h3 class="gen-name">Joseph Soule / Soles of Columbus County</h3>
+        <span class="gen-dates">patents of 1815</span>
+        <span class="status probable">Probable</span>
       </div>
-      <p class="gen-note">Born in North Carolina in 1766, the one son among six daughters. Held two land grants in the newly formed Columbus County (Patent No.146 and No.153, both 1815). Married Elizabeth Ann Simmons — a name later echoed in his descendants' naming patterns. Died in Columbus County in 1843, age 77.</p>
-      <p class="gen-flag">This is the weakest confirmed link in the chain: no will or estate record has yet been found naming Isaiah Soles (Gen. 7) as his son. That document is the single highest-priority item still needed.</p>
+      <p class="gen-note">Two state grants name a Joseph Soule or Joseph Soles in Columbus County. Patent 146: Joseph Soule, 50 acres on the west side of the Seven Creeks, entered 8 May 1815, dated 28 November 1815. Patent 153: Joseph Soles, 150 acres on the north side of Tanners Swamp. The Seven Creeks patent sits on the same watercourse as the 1793 Brunswick patent to Joseph Soles. That is the reason for placing this man next in the line. It is not a will, and it is not proof.</p>
+      <p class="gen-flag">Birth in 1766, death in 1843, a marriage to Elizabeth Ann Simmons, and "one son among six daughters" are not in these grants. Nothing here names Isaiah Soles as his son. That missing link is still the one a will, an estate, or a family Bible would have to close.</p>
       <div class="gallery">
-        <a class="thumb" href="#lb12"><img src="images/gen08-patent146-1815.jpg" alt="Patent 146"><span>Patent No.146 — 50 ac., Seven Creeks, May 8 1815</span></a>
-        <a class="thumb" href="#lb13"><img src="images/gen08-patent153-1815.jpg" alt="Patent 153"><span>Patent No.153 — 150 ac., Tanners Swamp, c.1815</span></a>
-        <a class="thumb" href="#lb14"><img src="images/gen08-columbus-patent-listing-1.jpg" alt="Columbus patent listing"><span>Columbus Co. patent listings</span></a>
-        <a class="thumb" href="#lb15"><img src="images/gen08-columbus-patent-listing-2.jpg" alt="Columbus patent listing 2"><span>Columbus Co. patent listings, continued</span></a>
-        <a class="thumb" href="#lb16"><img src="images/gen08-patent153-detail.jpg" alt="Patent 153 detail"><span>Patent No.153 detail &amp; surrounding grants</span></a>
-        <a class="thumb" href="#lb17"><img src="images/gen08-nclandgrants-patent146-153.jpg" alt="nclandgrants 146/153"><span>nclandgrants.com — Patent 146 &amp; 153</span></a>
+        <a class="thumb" href="#lb-pat146"><img src="images/patent-146-joseph-soule-1815.jpg" alt="Patent 146, Joseph Soule, 50 acres, Seven Creeks, 1815"><span>Patent 146, 50 acres, Seven Creeks, 1815</span></a>
+        <a class="thumb" href="#lb-pat153"><img src="images/patent-153-joseph-soles-tanners-swamp.jpg" alt="Patent 153, Joseph Soles, 150 acres, Tanners Swamp"><span>Patent 153, 150 acres, Tanners Swamp</span></a>
       </div>
     </div>
   </article>
-  <div id="lb12" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen08-patent146-1815.jpg"><p class="cap">NC Land Grant Patent No.146 — Joseph Soule, 50 acres, Seven Creeks, Columbus County, May 8, 1815.</p></div>
-  <div id="lb13" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen08-patent153-1815.jpg"><p class="cap">NC Land Grant Patent No.153 — Joseph Soles, 150 acres, Tanners Swamp, Columbus County, c.1815.</p></div>
-  <div id="lb14" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen08-columbus-patent-listing-1.jpg"><p class="cap">NC Land Grant Records — Columbus County patent listings.</p></div>
-  <div id="lb15" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen08-columbus-patent-listing-2.jpg"><p class="cap">NC Land Grant Records — Columbus County patent listings, continued.</p></div>
-  <div id="lb16" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen08-patent153-detail.jpg"><p class="cap">NC Land Grant Records — Patent No.153 detail and surrounding grants.</p></div>
-  <div id="lb17" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen08-nclandgrants-patent146-153.jpg"><p class="cap">NC Land Grant Records — Patent No.146 and No.153, nclandgrants.com.</p></div>
+  <div id="lb-pat146" class="lightbox"><a href="#gen8" class="close">&times; close</a><img src="images/patent-146-joseph-soule-1815.jpg" alt=""><p class="cap">State grant, File No. 146: Joseph Soule, 50 acres, Columbus County, west side of the Seven Creeks. Entered 8 May 1815. Dated 28 November 1815.</p></div>
+  <div id="lb-pat153" class="lightbox"><a href="#gen8" class="close">&times; close</a><img src="images/patent-153-joseph-soles-tanners-swamp.jpg" alt=""><p class="cap">State grant, File No. 153: Joseph Soles, 150 acres, Columbus County, north side of Tanners Swamp.</p></div>
 
-  <article class="gen">
+  <article class="gen" id="gen7">
     <div class="gen-num">7</div>
     <div class="gen-card">
       <div class="gen-top">
-        <h3 class="gen-name">Isaiah Soles</h3>
-        <span class="gen-dates">c.1805 – 1880</span>
-        <span class="status confirmed">Confirmed · 3 sources</span>
+        <h3 class="gen-name">Isaiah Souls / Soles</h3>
+        <span class="gen-dates">age 45 in 1850</span>
+        <span class="status documented">Documented</span>
       </div>
-      <p class="gen-note">Farmer in Columbus County, NC — appears in the 1850 census with wife Tabitha and six children including 18-year-old Joshua. A 1914 death index entry names him as the parent of his son Alva, then about 77. The Cartrette family lived next door in 1850, consistent with (though not proof of) the family's earlier Cartrette marriage.</p>
+      <p class="gen-note">The 1850 census of Columbus County, page 507, taken 12 September 1850, lists Isaiah Souls, 45, farmer, born in North Carolina, real estate 300, in dwelling 500, with Tabitha, 42, Joshua, 18, Rosa, 13, Henry, 11, Alice, 9, Molcy, 5, and Lennon, 3. The census does not say "son" or "wife." Dwelling 501 is Ishmael W. Price. Dwelling 502 is Thomas Cartret. The Cartrets were two doors away, not next door. A Columbus County death index entry reads: Alva Soles, 1 February 1914, parent Isaiah Soles, South Williams, Book 1, page 294. The index does not give Alva's age.</p>
+      <p class="gen-flag">No paper here makes Isaiah the son of the 1815 grantee. No 1880 census is in this archive, and his death year is not known from these records. The pictures once labeled "1880 census" are the Dartmouth birth registers.</p>
       <div class="gallery">
-        <a class="thumb" href="#lb18"><img src="images/gen07-1850-census-isaiah-cartrette.jpg" alt="1850 census"><span>1850 Census — Isaiah's household &amp; Cartrette neighbors</span></a>
-        <a class="thumb" href="#lb19"><img src="images/gen07-1850-census-header-detail.jpg" alt="1850 census header"><span>1850 Census — page header &amp; Isaiah detail</span></a>
-        <a class="thumb" href="#lb20"><img src="images/gen07-1850-census-full-page.jpg" alt="1850 census full page"><span>1850 Census — full page 507</span></a>
-        <a class="thumb" href="#lb21"><img src="images/gen07-death-index-alva-1914.jpg" alt="1914 death index"><span>Death Index — Alva Soles, parent Isaiah, 1914</span></a>
-        <a class="thumb" href="#lb22"><img src="images/gen07-death-index-overview.jpg" alt="Death index overview"><span>Death Index — overview page</span></a>
-        <a class="thumb" href="#lb23"><img src="images/gen07-1880-census-williams-twp.jpg" alt="1880 census"><span>1880 Census — Williams Twp. Soles/Soule households</span></a>
+        <a class="thumb" href="#lb-1850"><img src="images/census-1850-columbus-page-507.jpg" alt="1850 census, Columbus County, page 507, Isaiah Souls"><span>1850 census, page 507</span></a>
+        <a class="thumb" href="#lb-1850b"><img src="images/census-1850-isaiah-souls.jpg" alt="1850 census detail, Isaiah Souls household"><span>Isaiah's household, dwelling 500</span></a>
+        <a class="thumb" href="#lb-death"><img src="images/columbus-death-index-soles-1914.jpg" alt="Columbus County death index, Alva Soles, parent Isaiah Soles"><span>Death index, Alva Soles, parent Isaiah, 1914</span></a>
       </div>
     </div>
   </article>
-  <div id="lb18" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen07-1850-census-isaiah-cartrette.jpg"><p class="cap">1850 Federal Census, Columbus County NC, p.507 — Isaiah Souls household (Dwelling 501) and Cartrette family (Dwelling 502).</p></div>
-  <div id="lb19" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen07-1850-census-header-detail.jpg"><p class="cap">1850 Federal Census, Columbus County NC — page header and Isaiah Souls entry detail.</p></div>
-  <div id="lb20" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen07-1850-census-full-page.jpg"><p class="cap">1850 Federal Census, Columbus County NC — full page 507.</p></div>
-  <div id="lb21" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen07-death-index-alva-1914.jpg"><p class="cap">Columbus County Death Index, Book 1, p.294 — Alva Soles, parent Isaiah Soles, Feb 1, 1914.</p></div>
-  <div id="lb22" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen07-death-index-overview.jpg"><p class="cap">Columbus County Death Index — Vital Statistics overview page.</p></div>
-  <div id="lb23" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen07-1880-census-williams-twp.jpg"><p class="cap">1880 Federal Census, Williams Township, Columbus County NC — Soles/Soule households, page 119.</p></div>
+  <div id="lb-1850" class="lightbox"><a href="#gen7" class="close">&times; close</a><img src="images/census-1850-columbus-page-507.jpg" alt=""><p class="cap">1850 census, Columbus County, North Carolina, page 507, enumerated 12 September 1850. Isaiah Souls heads dwelling 500.</p></div>
+  <div id="lb-1850b" class="lightbox"><a href="#gen7" class="close">&times; close</a><img src="images/census-1850-isaiah-souls.jpg" alt=""><p class="cap">Same page, closer. Dwelling 500, Isaiah Souls. Dwelling 501, Ishmael W. Price. Dwelling 502, Thomas Cartret.</p></div>
+  <div id="lb-death" class="lightbox"><a href="#gen7" class="close">&times; close</a><img src="images/columbus-death-index-soles-1914.jpg" alt=""><p class="cap">Index to Vital Statistics, Deaths, Columbus County. Alva Soles, 1 February 1914, parent Isaiah Soles, South Williams, Book 1, page 294. McLaurin Soles, 20 May 1914, parent Morgan Soles, Book 1, page 303. This is not the 1790 census.</p></div>
 
-  <article class="gen">
+  <article class="gen" id="gen6">
     <div class="gen-num">6</div>
     <div class="gen-card">
       <div class="gen-top">
-        <h3 class="gen-name">Joshua Sowles / Soles</h3>
-        <span class="gen-dates">1832 – 1898</span>
-        <span class="status confirmed">Confirmed · 2 sources</span>
+        <h3 class="gen-name">Joshua Sowles</h3>
+        <span class="gen-dates">2 Feb 1832 – 27 Sep 1898</span>
+        <span class="status probable">Probable</span>
       </div>
-      <p class="gen-note">Listed at 18 in Isaiah's 1850 household. Served as 1st Lieutenant, 36th North Carolina Troops, CSA, and was taken as a prisoner of war. His military headstone independently confirms his birth and death dates.</p>
+      <p class="gen-note">The military marker reads Joshua Sowles, 1st Lieutenant, Company A, 36th Regiment N.C. Troops, Confederate States Army, 2 February 1832 – 27 September 1898, prisoner of war. The company line on the photograph can also be read "2d Co. A." A Joshua, age 18, is in Isaiah Souls's 1850 household, which fits a birth in 1832. The 1850 census has no relationship column, so the stone and the household together make him Isaiah's son probable, not proved. A 2006 reading of Old Soles Cemetery, Tabor City, recorded "SOWLES, Joshua, 1 Lieut Co A, 36 NC State Troops, CSA," and noted no dates on the stone the surveyor saw.</p>
       <div class="gallery">
-        <a class="thumb" href="#lb24"><img src="images/gen06-military-headstone-joshua-sowles.jpg" alt="Military headstone"><span>Military headstone — 1st Lt., 36th NC Troops CSA</span></a>
+        <a class="thumb" href="#lb-stone"><img src="images/headstone-joshua-sowles.jpg" alt="Military headstone of Joshua Sowles, 1832 to 1898"><span>Military marker, Joshua Sowles</span></a>
       </div>
     </div>
   </article>
-  <div id="lb24" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/gen06-military-headstone-joshua-sowles.jpg"><p class="cap">Military Headstone — Joshua Sowles, 1st Lt., 36th NC Troops CSA, Feb 2 1832 – Sep 27 1898, POW.</p></div>
+  <div id="lb-stone" class="lightbox"><a href="#gen6" class="close">&times; close</a><img src="images/headstone-joshua-sowles.jpg" alt=""><p class="cap">Marker in this archive: Joshua Sowles, 1st Lieutenant, Company A, 36th Regiment N.C. Troops, Confederate States Army, 2 February 1832 – 27 September 1898, prisoner of war. The company line can also be read "2d Co. A."</p></div>
 
-  <article class="gen">
+  <article class="gen" id="gen5">
     <div class="gen-num">5</div>
     <div class="gen-card">
       <div class="gen-top">
-        <h3 class="gen-name">Manley "Manly" Soles</h3>
-        <span class="gen-dates">1875 – 1934</span>
-        <span class="status supported">Supported</span>
+        <h3 class="gen-name">Manley Soles</h3>
+        <span class="gen-dates">family account only</span>
+        <span class="status unproven">Unproven family tradition</span>
       </div>
-      <p class="gen-note">Killed — stabbed to death — in Tabor City, NC, around 1934. His son Joshua, then thirteen, inherited the estate.</p>
-      <p class="no-image-note">No image in the current archive for this generation.</p>
+      <p class="gen-note">The family account says Manley Soles was killed in Tabor City about 1934 and that a son named Joshua inherited. No death record, estate, or newspaper item is in this archive, and none was found in the public sources checked for this revision. A boy born in 1923 would have been about eleven in 1934, not thirteen, so that story cannot be right on both the year and the age.</p>
+      <p class="no-image-note">No document in the archive for this generation.</p>
     </div>
   </article>
 
-  <article class="gen">
+  <article class="gen" id="gen4">
     <div class="gen-num">4</div>
     <div class="gen-card">
       <div class="gen-top">
         <h3 class="gen-name">Joshua Soles</h3>
-        <span class="gen-dates">1923 – Oct 1999</span>
-        <span class="status supported">Supported</span>
+        <span class="gen-dates">family account, 1923–1999</span>
+        <span class="status unproven">Unproven family tradition</span>
       </div>
-      <p class="gen-note">Lived his entire life at 59 Fipps Lane, Tabor City, NC. Died at Whiteville Hospital in October 1999.</p>
-      <p class="no-image-note">No image in the current archive for this generation.</p>
+      <p class="gen-note">The family account places a Joshua Soles in Tabor City, born in 1923 and died at Whiteville Hospital in October 1999. No certificate, obituary, or Bible record is in this archive. The street where he is said to have lived is left off this page.</p>
+      <p class="no-image-note">No document in the archive for this generation.</p>
     </div>
   </article>
 
-  <article class="gen">
+  <article class="gen" id="gen3">
     <div class="gen-num">3</div>
     <div class="gen-card">
       <div class="gen-top">
         <h3 class="gen-name">Danny Soles</h3>
-        <span class="gen-dates">b. Sept 6, 1946 — Living</span>
+        <span class="gen-dates">Living</span>
         <span class="status living">Living</span>
       </div>
-      <p class="gen-note">Born on his mother Agnes's 18th birthday. Lives at 3254 Pelligrini Ave, Hope Mills, NC. Father of Karen Soles and Kevin Soles.</p>
+      <p class="gen-note">Living. Father of Karen Soles and Kevin Soles. His street address and full birth date are not published here.</p>
     </div>
   </article>
 
-  <article class="gen">
+  <article class="gen" id="gen2">
     <div class="gen-num">2</div>
     <div class="gen-card">
       <div class="gen-top">
@@ -378,11 +372,11 @@
         <span class="gen-dates">Living</span>
         <span class="status living">Living</span>
       </div>
-      <p class="gen-note">Mother of Andrew Bullard. Sister of Kevin Soles.</p>
+      <p class="gen-note">Living. Mother of Andrew Bullard. Sister of Kevin Soles.</p>
     </div>
   </article>
 
-  <article class="gen">
+  <article class="gen" id="gen1">
     <div class="gen-num">1</div>
     <div class="gen-card">
       <div class="gen-top">
@@ -390,7 +384,7 @@
         <span class="gen-dates">Living</span>
         <span class="status living">Living</span>
       </div>
-      <p class="gen-note">Compiler of this record — the reason all of the above got written down in one place. Father of Lucas Bullard and Olivia Bullard.</p>
+      <p class="gen-note">Living. Compiler of this record. Father of Lucas Bullard and Olivia Bullard.</p>
     </div>
   </article>
 
@@ -398,59 +392,49 @@
 
 <section class="context-block">
   <div class="section-head" style="margin-top:0;">
-    <p class="eyebrow">Collateral Relatives</p>
-    <h2>Not Direct Ancestors — But Part of the Story</h2>
-    <p>A few names turn up in the record who aren't in the direct line but are close enough to be worth keeping.</p>
+    <p class="eyebrow">Other people in the records</p>
+    <h2>Not Yet Placed in the Direct Line</h2>
+    <p>These names are on pages in the archive. None of them is proved as the next father in the numbered line.</p>
   </div>
   <article class="gen-card">
     <div class="gen-top">
-      <h3 class="gen-name" style="font-size:20px;">Joshua Soles</h3>
-      <span class="gen-dates">c.1768 – 1830</span>
-      <span class="status probable">Highly Probable</span>
+      <h3 class="gen-name" style="font-size:20px;">Joshua Soles, a household head</h3>
+      <span class="status documented">Name on a census page</span>
     </div>
-    <p class="gen-note">Brother of Joseph F. Soles (Gen. 8), both likely sons of Joseph Soule Sr. (Gen. 9) and Helen Ann Cartrette. An earlier draft of this record mistakenly slotted him into the numbered chain as if he were a direct ancestor — a sibling can't sit between a father and son in a lineage, so he's listed here instead, still documented, just correctly placed.</p>
+    <p class="gen-note">A census page numbered 20A lists Joshua Soles among the heads of household, near John Clarke, Benjamin Clarke, and Moses Simmons. The sheet in this archive has no year, no county, and no "District 30A." It does not say he was anyone's brother. An earlier draft called him a brother of the 1815 grantee and placed him in the 1800 census of District 30A. The picture does not say that.</p>
     <div class="gallery">
-      <a class="thumb" href="#lb25"><img src="images/context-1800-census-joshua-soles-brother.jpg" alt="1800 census Joshua Soles"><span>1800 Census, NC District 30A — household head</span></a>
+      <a class="thumb" href="#lb-20a"><img src="images/census-page-20a-joshua-soles.jpg" alt="Census page 20A listing Joshua Soles"><span>Census page 20A, Joshua Soles</span></a>
     </div>
   </article>
-  <div id="lb25" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-1800-census-joshua-soles-brother.jpg"><p class="cap">1800 Federal Census, NC District 30A — Joshua Soles listed as household head.</p></div>
+  <div id="lb-20a" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/census-page-20a-joshua-soles.jpg" alt=""><p class="cap">Census page 20A. Joshua Soles is a head of household. Year and county are not on this image. This is not an 1850 header.</p></div>
 
   <article class="gen-card">
     <div class="gen-top">
-      <h3 class="gen-name" style="font-size:20px;">Chadwick Soule &amp; extended land grants</h3>
-      <span class="gen-dates">early 1800s, Columbus Co. NC</span>
-      <span class="status secondary">Context</span>
+      <h3 class="gen-name" style="font-size:20px;">Edward Souls, a Columbus grant</h3>
+      <span class="status documented">A grant, not the line</span>
     </div>
-    <p class="gen-note">Chadwick Soule received a 200-acre grant at Bog Branch in 1815 — the same neighborhood as Joseph F. Soles's land. Likely a son of Joseph Soule Sr. born after the family's move to North Carolina, but not yet placed in the direct line. A neighboring 1813 survey also names "Soles corner" as a boundary marker, meaning the family's land was already a fixed local landmark by then.</p>
+    <p class="gen-note">The patent book also grants Edward Souls 100 acres in Columbus County, entered 2 January 1815 and dated 28 November 1815. He is not placed as a son or a brother. The file once labeled as Morgan Soles's death record is this grant.</p>
     <div class="gallery">
-      <a class="thumb" href="#lb26"><img src="images/context-patent155-chadwick-1815.jpg" alt="Patent 155"><span>Patent No.155 — Chadwick Soule, 200 ac., 1815</span></a>
-      <a class="thumb" href="#lb27"><img src="images/context-nclandgrants-patent155-161.jpg" alt="Patent 155/161"><span>nclandgrants.com — Patent 155 &amp; 161</span></a>
-      <a class="thumb" href="#lb28"><img src="images/context-soles-corner-survey.jpg" alt="Soles corner survey"><span>"Soles corner" survey reference, 1813</span></a>
-      <a class="thumb" href="#lb29"><img src="images/context-nclandgrants-patent-entries-1.jpg" alt="Patent entries"><span>NC land grant patent entries</span></a>
-      <a class="thumb" href="#lb30"><img src="images/context-nclandgrants-patent-entries-2.jpg" alt="Patent entries continued"><span>NC land grant patent entries, continued</span></a>
-      <a class="thumb" href="#lb31"><img src="images/context-patent-index-page-1.jpg" alt="Patent index"><span>NC land grant patent index page</span></a>
-      <a class="thumb" href="#lb32"><img src="images/context-patent-index-page-2.jpg" alt="Patent index continued"><span>NC land grant patent index, continued</span></a>
-      <a class="thumb" href="#lb33"><img src="images/context-1880-census-simmons-joseph-b.jpg" alt="1880 census Simmons"><span>1880 Census — Simmons Soule &amp; Joseph B. Soule households</span></a>
-      <a class="thumb" href="#lb34"><img src="images/context-death-index-morgan-soles.jpg" alt="Morgan Soles death index"><span>Death Index — Morgan Soles, May 20 1914</span></a>
+      <a class="thumb" href="#lb-edward"><img src="images/patent-edward-souls-columbus.jpg" alt="Grant to Edward Souls, Columbus County, 1815"><span>Edward Souls, 100 acres, 1815</span></a>
     </div>
   </article>
-  <div id="lb26" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-patent155-chadwick-1815.jpg"><p class="cap">NC Land Grant Patent No.155 — Chadwick Soule, 200 acres, Bog Branch, Columbus County, Jan 3, 1815.</p></div>
-  <div id="lb27" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-nclandgrants-patent155-161.jpg"><p class="cap">NC Land Grant Records — Patent No.155 (Chadwick Soule) and No.161 (Duncan / "Soles corner" reference).</p></div>
-  <div id="lb28" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-soles-corner-survey.jpg"><p class="cap">NC Land Grant Records — "Soles corner" survey reference detail, nclandgrants.com, 1813.</p></div>
-  <div id="lb29" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-nclandgrants-patent-entries-1.jpg"><p class="cap">NC Land Grant Records — patent entries, nclandgrants.com.</p></div>
-  <div id="lb30" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-nclandgrants-patent-entries-2.jpg"><p class="cap">NC Land Grant Records — patent entries, continued.</p></div>
-  <div id="lb31" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-patent-index-page-1.jpg"><p class="cap">NC Land Grant Records — patent index page.</p></div>
-  <div id="lb32" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-patent-index-page-2.jpg"><p class="cap">NC Land Grant Records — patent index, continued.</p></div>
-  <div id="lb33" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-1880-census-simmons-joseph-b.jpg"><p class="cap">1880 Federal Census, Williams Township — Simmons Soule and Joseph B. Soule households.</p></div>
-  <div id="lb34" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/context-death-index-morgan-soles.jpg"><p class="cap">Columbus County Death Index, Book 1, p.303 — Morgan Soles entry, May 20, 1914.</p></div>
+  <div id="lb-edward" class="lightbox"><a href="#timeline-head" class="close">&times; close</a><img src="images/patent-edward-souls-columbus.jpg" alt=""><p class="cap">State grant to Edward Souls, 100 acres, Columbus County, entered 2 January 1815, dated 28 November 1815. Not a death index.</p></div>
 
   <article class="gen-card">
     <div class="gen-top">
-      <h3 class="gen-name" style="font-size:20px;">Kevin Soles &amp; Justin Soles</h3>
+      <h3 class="gen-name" style="font-size:20px;">McLaurin Soles</h3>
+      <span class="status documented">Death index only</span>
+    </div>
+    <p class="gen-note">The same 1914 death index that names Alva also lists McLaurin Soles, 20 May 1914, parent Morgan Soles, South Williams, Book 1, page 303. He is not in the numbered line.</p>
+  </article>
+
+  <article class="gen-card">
+    <div class="gen-top">
+      <h3 class="gen-name" style="font-size:20px;">Kevin Soles and Justin Soles</h3>
       <span class="gen-dates">Living</span>
       <span class="status living">Living</span>
     </div>
-    <p class="gen-note">Kevin Soles is Danny Soles's other child and Karen Soles's brother — not in the numbered direct line to Andrew Bullard, but part of the same generation. His son, Justin Soles, continues the Soles name into the next generation alongside Andrew's own children, below.</p>
+    <p class="gen-note">Kevin Soles is Danny Soles's other child and Karen Soles's brother. His son Justin Soles carries the Soles name in the next generation, with Andrew's children.</p>
   </article>
 </section>
 
@@ -458,49 +442,218 @@
   <div class="section-head" style="margin-top:0;">
     <p class="eyebrow">Looking Forward</p>
     <h2>The Next Generation</h2>
-    <p>Where the record picks back up, going forward instead of back.</p>
   </div>
   <article class="gen-card">
     <div class="gen-top">
-      <h3 class="gen-name" style="font-size:20px;">Lucas Bullard &amp; Olivia Bullard</h3>
+      <h3 class="gen-name" style="font-size:20px;">Lucas Bullard and Olivia Bullard</h3>
       <span class="gen-dates">Living</span>
       <span class="status living">Living</span>
     </div>
-    <p class="gen-note">Children of Andrew Bullard (Gen. 1) — the newest generation of the Soule line, thirteen generations and over four hundred years from George Soule's landing at Plymouth.</p>
+    <p class="gen-note">Living. Children of Andrew Bullard.</p>
   </article>
 </section>
 
-<section class="integrity">
+<section class="integrity" id="evidence-log">
   <div class="wrap">
-    <h2>How This Record Was Checked</h2>
-    <p class="lede">This isn't a finished, notarized proof — it's a working family record, kept honest on purpose. Every generation is labeled by how well it's backed up, and every correction made along the way is kept visible rather than quietly erased.</p>
+    <h2>Evidence Log</h2>
+    <p class="lede">Each claim on this page, the source, what that source says, and the status. If a picture used to carry another name, the caption above is the one to trust. Compiled trees are marked secondary. Nothing below was guessed to fill a gap.</p>
     <div class="legend">
-      <div class="legend-item"><span class="dot" style="background:var(--confirmed)"></span>Confirmed — primary source document</div>
-      <div class="legend-item"><span class="dot" style="background:var(--supported)"></span>Supported — strong secondary evidence</div>
-      <div class="legend-item"><span class="dot" style="background:var(--probable)"></span>Highly probable — documentary sequence</div>
-      <div class="legend-item"><span class="dot" style="background:var(--secondary)"></span>Secondary source — not yet in the archive</div>
-      <div class="legend-item"><span class="dot" style="background:var(--living)"></span>Living relative</div>
+      <div class="legend-item"><span class="dot" style="background:var(--confirmed)"></span>Documented — the source says it</div>
+      <div class="legend-item"><span class="dot" style="background:var(--probable)"></span>Probable — reasoning is stated</div>
+      <div class="legend-item"><span class="dot" style="background:var(--seal)"></span>Unproven family tradition</div>
+      <div class="legend-item"><span class="dot" style="background:var(--secondary)"></span>Secondary — a compiled account</div>
+      <div class="legend-item"><span class="dot" style="background:var(--living)"></span>Living relative, name only</div>
     </div>
+
+    <p class="group-label">George Soule, the passenger</p>
+    <article class="elog">
+      <h3>He is a Mayflower passenger with known descendants</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src">General Society of Mayflower Descendants, passenger profiles, <a href="https://themayflowersociety.org/passenger-profiles/">themayflowersociety.org/passenger-profiles/</a>. The North Carolina society states the count: <a href="https://ncmayflower.org/Eligibility">ncmayflower.org/Eligibility</a>.</p>
+      <p>The Society's list names 51 passengers with known descendants, in 26 families. George Soule is on the list. An older line on this page said he was one of 22 lines. That number is not the Society's current list.</p>
+    </article>
+    <article class="elog">
+      <h3>His 1677 will names a son George, already given the Dartmouth land</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src">Transcription of the will, <a href="https://mayflowerhistory.com/will-of-george-soule">mayflowerhistory.com/will-of-george-soule</a>, from the Plymouth Colony probate. A Society biography cites the same will at <em>Mayflower Descendant</em> 2:81–83: <a href="https://mayflower.americanancestors.org/george-soule-biography">mayflower.americanancestors.org/george-soule-biography</a>.</p>
+      <p>Dated 11 August 1677 at Duxbury, codicil 20 September 1677. He is George Soule senior of Duxbury. He had already given Dartmouth land to sons Nathaniel and George. He does not name William. Volume VII of <em>The Mayflower Descendant</em> is not this will.</p>
+    </article>
+    <article class="elog">
+      <h3>The Compact print lists him</h3>
+      <p><span class="status documented">Documented as a print, not as the original</span></p>
+      <p class="src"><code>images/mayflower-compact-commemorative.jpg</code></p>
+      <p>A commemorative sheet pairing a handwritten copy with the 1669 printed signers from Morton's <em>New England's Memorial</em>. George Soule is in the printed list, and a facsimile signature reads George Soule. The original Compact is lost. The print does not prove the signature's form.</p>
+    </article>
+
+    <p class="group-label">George of Dartmouth, and William</p>
+    <article class="elog">
+      <h3>George Soule of Dartmouth left a will in 1697 naming eldest son William</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src">George Ernest Bowman, "The Wills and Inventories of George Soule and his Widow Deborah," <em>The Mayflower Descendant</em> VII (1905): 211–212. Full text read at <a href="https://archive.org/details/mayflowerdescendv7mass">archive.org/details/mayflowerdescendv7mass</a>.</p>
+      <p>Will dated 25 March 1697. Proved 30 June 1704. Inventory 17 May 1704, so he had died shortly before that day. Wife Deborah. Children named: William (eldest), John, Nathan, Deborah, Mary, Lydia, Sarah. Seven children, not eight. Deborah's own will is in the same article. The passenger's will is not.</p>
+    </article>
+    <article class="elog">
+      <h3>Benjamin, son of William, born 14 May 1698; mother Hannah in a church record</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><em>Vital Records of Dartmouth, Massachusetts, to the Year 1850</em>, vol. 1, Births (Boston: NEHGS, 1929), Soule entries, as transcribed at <a href="http://dunhamwilcox.net/ma/dartmouth_birth_8.htm">dunhamwilcox.net/ma/dartmouth_birth_8.htm</a>.</p>
+      <p>"Benjamin, s. William [William and Hannah, C.R.3.], May 14, 1698." The town line says son of William. The bracket is the book's addition from the church record it labels C.R.3, which names Hannah and does not give a surname. The surname Eaton is not in this entry.</p>
+    </article>
+    <article class="elog">
+      <h3>Benjamin Sole married Mary Holway, 25 October 1721</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/sandwich-marriage-1721.jpg</code>, Sandwich register, pages 68–69.</p>
+      <p>"Benjamin Sole of Dartmouth and Mary Holway of Sandwich were married Oct 25 1721." This file used to be named as a Dartmouth Quaker pedigree. It is the marriage.</p>
+    </article>
+    <article class="elog">
+      <h3>Children of Benjamin, and Joseph's mother recorded as Anne</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src">Two manuscripts in this archive: <code>images/dartmouth-births-benjamin-children.jpg</code> (register pages 116–117) and <code>images/dartmouth-soule-birth-list.jpg</code>. The same births are in the 1929 vital records, same URL as above. A second copy of the birth list is <code>images/duplicate-dartmouth-soule-birth-list.jpg</code> and is not a second source.</p>
+      <p>Silvanus/Sulvenus, son of Benjamin, 6 August 1722. Benjamin, son of Benjamin, 28 November 1724. Mary, daughter of Benjamin, 9 March 1726/7. Anne, daughter of Benjamin, 24 October 1729. Joseph, son of Benjamin and Anne, 11 January 1731. The 1929 book says the older children were "recorded in group with Joseph, 1731." Only Joseph's entry names the mother, and both manuscripts and the printed book say Anne. Mary Holway is the wife in the 1721 marriage. These two statements are both in the records. They are not reconciled here.</p>
+    </article>
+    <article class="elog">
+      <h3>The "Joseph and Elisabeth" children on that birth list are a different Joseph</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src">Same 1929 vital records, and <code>images/dartmouth-soule-birth-list.jpg</code>.</p>
+      <p>"Charles (Sowle), s. Joseph (s. William) and Elisabeth, Aug. 2, 1763." "Benjamin (Sowle), s. Joseph and Elisabeth, Sept. 23, 1766." That Joseph is the son of William born 8 November 1701, not the son of Benjamin born in 1731. The list does not show a Joseph F. born in 1766 as an only son.</p>
+    </article>
+
+    <p class="group-label">The Bladen grants</p>
+    <article class="elog">
+      <h3>Two grants on the patent-book page: 50 acres and 320 acres</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/patent-book-benjamin-soul-1735.jpg</code></p>
+      <p>Benjamin Soul, 50 acres, Bladen, dated 20 February 1735, margin number 1021. Benjamin Soul, 320 acres, Bladen, on a branch of the Cape Fear, dated 13 September 1735, margin number 1023. Not three grants, not 690 acres, and not files 321, 322, and 324 on this page.</p>
+    </article>
+    <article class="elog">
+      <h3>File No. 324 is one 320-acre grant</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/bladen-file-324-benjamin-soul.jpg</code>, a card from nclandgrants.com, collection S.108.463, Bladen County land-grant files.</p>
+      <p>No. 324. County: Bladen. Name: Soul, Benjamin. Acres: 320. Issued: 13 September 1735. Book 5, page 369. This file used to be named as Alva Soles's death index. It is the grant card.</p>
+    </article>
+    <article class="elog">
+      <h3>The council ordered more tracts than the one page shows</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src">Colonial Records of North Carolina, vol. 4, council journal 4–29 September 1735, read at <a href="https://docsouth.unc.edu/csr/index.php/document/csr04-0034">docsouth.unc.edu, csr04-0034</a>, and council journal 17–21 February 1735/6, read at <a href="https://docsouth.unc.edu/csr/index.php/document/csr04-0073">docsouth.unc.edu, csr04-0073</a>.</p>
+      <p>In the September 1735 journal the council ordered patents for "Benjm Sowle 320 Bladen" and another 320 acres, then ordered that patents including "Ben Sowl 300 ac on the N.W. above Swann's Creek" and "320 ac on Hammond's Creek" lie in the Secretary's office until 20 January next. On 20/21 February 1735/6 the council granted "Benja Sowl 50 Bladen" and "Benj Sowl 100 Bladen." The February date is 1735/6, old style, which is February 1736 new style. The 50 acres on the patent book, dated 20 February 1735, may be that grant. The page does not say so in words.</p>
+    </article>
+    <article class="elog">
+      <h3>A compiled account gives one 320-acre grant on 20 January 1735/6, and a death after 1743 and before 1769</h3>
+      <p><span class="status secondary">Secondary</span></p>
+      <p class="src">WikiTree, <a href="https://www.wikitree.com/wiki/Soule-977">Soule-977</a>, summarizing <em>George Soule of the Mayflower and his Descendants for Four Generations</em>, Mayflower Families in Progress, 7th ed. (Plymouth: General Society of Mayflower Descendants, 2015). That book was not in hand. WikiTree says the grant citation inside it is North Carolina Crown Grants 2:113.</p>
+      <p>The summary says Benjamin petitioned 13 September 1735 for 300 acres above Swann's Creek and 320 acres on Hammond's Creek, and that 320 acres were granted 20 January 1735/6. It says he sued William Small on 1 August 1743 and is absent from a 1769 tax list, so the death falls after 1743 and before 1769. The 1743 case and the 1769 list were not seen for this revision. The death year 1774 on the old page has no source here, and it contradicts that summary.</p>
+    </article>
+
+    <p class="group-label">Brunswick and Columbus</p>
+    <article class="elog">
+      <h3>Joseph Soles heads a household in Brunswick County in 1790</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/census-1790-brunswick-soles.jpg</code></p>
+      <p>1790 census, Brunswick County, page 28. Joseph Soles, 2 / 1 / 3. Timothy Soles and Nathaniel Soles are on the same page. The census does not give ages, a wife, or a death. This file used to be named as the 1721 marriage.</p>
+    </article>
+    <article class="elog">
+      <h3>Patent 290, Joseph Soles, 153 acres, 12 November 1793</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/patent-290-joseph-soles-1793.jpg</code>, Brunswick deed book, page 295. The index agrees: <code>images/brunswick-index-sowl.jpg</code>, grant from the State, Book 6, page 295. The slip <code>images/brunswick-book6-page295-slip.jpg</code> reads Book 6, page 295. <code>images/duplicate-patent-290.jpg</code> is the same patent page again.</p>
+      <p>"Patent No. 290. Joseph Soles 153 acres" on Seven Creek, Brunswick County, dated 12 November 1793, signed by J. Glasgow, Secretary. A state grant. It is not an entry of 1780, and it is not 140 acres in 1758. A grantee named in November 1793 was not dead in 1790.</p>
+    </article>
+    <article class="elog">
+      <h3>The index shows a deed from Sylvanus Sowl to Joseph Sowl</h3>
+      <p><span class="status documented">The index entry is documented. The deed is not here.</span></p>
+      <p class="src"><code>images/brunswick-index-sowl.jpg</code>, Brunswick County general index, photographed from brunswick-live.inttek.net. A tighter crop of the same index is <code>images/duplicate-brunswick-index-sowl.jpg</code>.</p>
+      <p>Vendee Joseph Sowl, vendor Sylvanus Sowl, deed, Book 2, page 114. The index does not give the date, the acres, or a relationship. Benjamin's Dartmouth sons include a Silvanus born in 1722 and a Joseph born in 1731. That is why the deed matters. It does not, by itself, prove the Brunswick men are those sons. The deed book page was not seen.</p>
+    </article>
+    <article class="elog">
+      <h3>Patent 146, Joseph Soule, 50 acres on the Seven Creeks, 1815</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/patent-146-joseph-soule-1815.jpg</code>. <code>images/duplicate-patent-146.jpg</code> is the same page. It is not an 1813 "Soles corner" survey.</p>
+      <p>File No. 146. State of North Carolina to Joseph Soule, 50 acres, Columbus County, west side of the Seven Creeks. Entered 8 May 1815. Dated 28 November 1815.</p>
+    </article>
+    <article class="elog">
+      <h3>Patent 153, Joseph Soles, 150 acres on Tanners Swamp</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/patent-153-joseph-soles-tanners-swamp.jpg</code></p>
+      <p>File No. 153. State of North Carolina to Joseph Soles, 150 acres, Columbus County, north side of Tanners Swamp. The page once filed under this patent number that shows William Coley is a different grant and is not cited.</p>
+    </article>
+    <article class="elog">
+      <h3>The 1793 and 1815 Seven Creeks grants are the reason for calling the Columbus Joseph the next generation</h3>
+      <p><span class="status probable">Probable</span></p>
+      <p class="src">The two patents above.</p>
+      <p>Same surname, same watercourse, a generation apart, Brunswick then Columbus. No record here says the 1815 grantee was the son of the 1793 grantee, or that either man was the child born in Dartmouth in 1731. Birth in 1766, death in 1843, and a wife Elizabeth Ann Simmons are unproved.</p>
+    </article>
+    <article class="elog">
+      <h3>Edward Souls received 100 acres in Columbus County in 1815</h3>
+      <p><span class="status documented">Documented, and not placed</span></p>
+      <p class="src"><code>images/patent-edward-souls-columbus.jpg</code></p>
+      <p>Edward Souls, 100 acres, Columbus County, entered 2 January 1815, dated 28 November 1815. Not Morgan Soles's death, and not Chadwick Soule.</p>
+    </article>
+
+    <p class="group-label">Isaiah, Joshua, and the twentieth century</p>
+    <article class="elog">
+      <h3>Isaiah Souls's 1850 household</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/census-1850-columbus-page-507.jpg</code> and <code>images/census-1850-isaiah-souls.jpg</code></p>
+      <p>Columbus County, page 507, 12 September 1850. Dwelling 500: Isaiah Souls, 45, farmer, born North Carolina, real estate 300; Tabitha, 42; Joshua, 18; Rosa, 13; Henry, 11; Alice, 9; Molcy, 5; Lennon, 3. Dwelling 501 is Ishmael W. Price. Dwelling 502 is Thomas Cartret, with Elizabeth, Richard, and Eliza. No relationship is stated. No death year is stated.</p>
+    </article>
+    <article class="elog">
+      <h3>Isaiah Soles was the father of Alva Soles, who died 1 February 1914</h3>
+      <p><span class="status documented">Documented</span></p>
+      <p class="src"><code>images/columbus-death-index-soles-1914.jpg</code></p>
+      <p>Index to deaths, Columbus County. Alva Soles, 1 February 1914, parent Isaiah Soles, South Williams township, Book 1, page 294. No age. The same page lists McLaurin Soles, 20 May 1914, parent Morgan Soles, Book 1, page 303.</p>
+    </article>
+    <article class="elog">
+      <h3>Joshua Sowles, 2 February 1832 – 27 September 1898, 1st Lieutenant</h3>
+      <p><span class="status documented">The marker is documented. The parentage is probable.</span></p>
+      <p class="src"><code>images/headstone-joshua-sowles.jpg</code>. Cemetery survey: Teresa Hilburn, 18 February 2006, <a href="https://www.ncgenweb.us/columbus/oldsoles.html">NCGenWeb, Old Soles Cemetery</a>.</p>
+      <p>The marker in the archive gives the name, 1st Lieutenant, Company A, 36th Regiment N.C. Troops, Confederate States Army, the two dates, and "prisoner of war." The company line on the photograph can also be read "2d Co. A." The 1850 household has a Joshua, age 18, under Isaiah Souls. That is the probable link. The 2006 survey transcribed "1 Lieut Co A 36 NC State Troops CSA" and recorded no dates, so the dated stone may be a later marker.</p>
+    </article>
+    <article class="elog">
+      <h3>Joshua Soles on census page 20A</h3>
+      <p><span class="status documented">The name is documented. The kinship is not.</span></p>
+      <p class="src"><code>images/census-page-20a-joshua-soles.jpg</code>. <code>images/duplicate-census-page-20a.jpg</code> is the same sheet, once labeled as an 1850 header.</p>
+      <p>Page 20A. Joshua Soles is a head of household. No year, county, or relationship is printed on the image.</p>
+    </article>
+    <article class="elog">
+      <h3>Manley Soles, and Joshua Soles born in 1923</h3>
+      <p><span class="status unproven">Unproven family tradition</span></p>
+      <p class="src">No document in this archive. Public searches for a Tabor City death, a deed, or an obituary did not produce a record that could be opened and read.</p>
+      <p>The old sentence that Joshua was thirteen in 1934 does not fit a birth in 1923. Neither the death nor the inheritance is proved. The 1923–1999 dates and the Whiteville Hospital death are family account only.</p>
+    </article>
+    <article class="elog">
+      <h3>Living people</h3>
+      <p><span class="status living">Living</span></p>
+      <p class="src">Family knowledge of the compiler. Not a public record.</p>
+      <p>Danny Soles, Karen Soles, Kevin Soles, Justin Soles, Andrew Bullard, Lucas Bullard, and Olivia Bullard are named. No street address and no full birth date is printed.</p>
+    </article>
+
+    <p class="group-label">Pictures that are not evidence for this family</p>
+    <ul class="unused">
+      <li><code>not-evidence-william-coley-grant.jpg</code> — a Columbus grant to William Coley, about file 159, Stake Branch. Once named as Patent 153.</li>
+      <li><code>not-evidence-other-1815-grants.jpg</code> — other 1815 grants, around file 174. Once named as patents 146 and 153.</li>
+      <li><code>not-evidence-columbus-grant-155.jpg</code> — file 155, not read as Chadwick Soule. Once named as Chadwick's 200 acres.</li>
+      <li><code>not-evidence-other-columbus-grants.jpg</code> — neighboring grants, not a "Soles corner" survey.</li>
+      <li><code>not-evidence-patent-book-page.jpg</code> — another patent-book page. Once named as the death-index overview.</li>
+      <li><code>not-evidence-brunswick-deed-page-291.jpg</code>, <code>292</code>, <code>293</code>, <code>296</code>, and <code>297</code> — other Brunswick deed-book pages. No Soles grant was read on them. Pages 296 and 297 are other people's deeds.</li>
+      <li><code>not-evidence-numeric-schedule.jpg</code> — a numeric schedule whose names are not this family's births. Once named as Joseph's Dartmouth birth.</li>
+      <li><code>not-evidence-dartmouth-mixed-register.jpg</code> — a Dartmouth book mixing many families. It is not a Soule pedigree and is not cited.</li>
+    </ul>
+    <p class="lede" style="margin-top:22px;">No 1880 census is in the archive. Both files once called 1880 are the Dartmouth birth pages. No image here shows Chadwick Soule, a "Soles corner," or files 321 and 322.</p>
+
     <div class="grid-notes">
       <div class="note-card">
-        <h3>19 sources, 35 photographs</h3>
-        <p>The written Evidence Log names 19 distinct primary-source documents. The photo archive holds 35 images because several documents — the 1850 census, the land patents, the death index — are represented more than once: a full-page shot plus a cropped detail, or a record plus its index-site listing. Nothing here is double-counted as a separate source; it's the same 19 records, photographed more than once for legibility.</p>
+        <h3>What would close the line</h3>
+        <p>Brunswick Deed Book 2, page 114, for the Sylvanus Sowl to Joseph Sowl deed. A Columbus County estate or will naming Isaiah as son of Joseph. The original Dartmouth book and the church record C.R.3, for Anne beside Mary Holway. The 20 January 1735/6 patent, if it is a different sheet from the 13 September card. An 1880 schedule, if Isaiah was still alive. A death certificate or estate for Manley, and one for Joshua of 1923.</p>
       </div>
       <div class="note-card">
-        <h3>George Soule II restored</h3>
-        <p>An earlier draft connected William Soule directly to the Mayflower's George Soule. Published Soule genealogies don't list a son named William — only a grandson, through George Soule II. That missing generation has been added back in.</p>
+        <h3>Where to get them</h3>
+        <p>Brunswick Register of Deeds, Bolivia, for Deed Book 2. Columbus Clerk of Superior Court, Whiteville, for estates. State Archives of North Carolina, Raleigh, for the patent books, the 1743 court case, and coroner's inquests. nclandgrants.com is free as a guest. FamilySearch has the Brunswick deed films and the North Carolina death certificates through 1930. The Mayflower Families in Progress Soule book is sold by the General Society. Later death certificates are at NC Vital Records or on an Ancestry subscription.</p>
       </div>
       <div class="note-card">
-        <h3>Joshua Soles re-placed</h3>
-        <p>A sibling of Joseph F. Soles had been numbered as if he were a direct ancestor. He's still documented — just moved to the collateral-relatives section, where a brother belongs.</p>
+        <h3>George the second, put back</h3>
+        <p>William is the eldest son in the 1697 will, and the passenger's will never names a William. The generation between them stays.</p>
       </div>
       <div class="note-card">
-        <h3>Royal Grant recount</h3>
-        <p>The Royal Land Grant story originally cited a single 320-acre grant dated January 1736. Cross-checking against the state archive's own index turned up the actual record: three separate Crown Grants (50 + 320 + 320 acres) dated February and September 1735, each appearing under multiple file numbers across the archive's cross-referenced volumes. The corrected total is 690 acres, not 320 — a better-documented and larger story than the original draft had.</p>
-      </div>
-      <div class="note-card">
-        <h3>Still open</h3>
-        <p>The link between Joseph F. Soles and his father is not yet closed by a will or estate record — the single highest-priority document still to be found. A naming discrepancy (Anne vs. Mary Holway) also needs a look at the original register page.</p>
+        <h3>Not submitted</h3>
+        <p>This is a working family record. It has not been submitted to the Mayflower Society, and the links from Joseph of Dartmouth through Manley are not yet the kind of proof that society requires.</p>
       </div>
     </div>
   </div>
@@ -508,7 +661,7 @@
 
 <footer>
   <div class="anchor">⚓</div>
-  <p>Soles / Soule Family Lineage — compiled for family use.<br>Not yet submitted for Mayflower Society verification.</p>
+  <p>Soles / Soule Family Lineage — compiled for family use.<br>Not yet submitted for Mayflower Society verification. Claims and sources are in the <a href="#evidence-log">Evidence Log</a>.</p>
 </footer>
 
 </body>
